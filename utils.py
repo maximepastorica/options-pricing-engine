@@ -1,5 +1,6 @@
 import numpy as np
 
+
 def compute_d1_d2(
         S: float,
         K: float,

@@ -1,9 +1,10 @@
-import matplotlib.pyplot as plt, numpy as np
-from black_scholes import black_scholes
+import matplotlib.pyplot as plt
+import numpy as np
+
 from binomial_tree import binomial_tree
-from utils import (validate_model_inputs, 
-                   validate_option_type,
-                   validate_steps)
+from black_scholes import black_scholes
+from utils import validate_model_inputs, validate_option_type, validate_steps
+
 
 def plot_crr_convergence(
     S: float,

@@ -1,9 +1,7 @@
-from utils import (
-    validate_model_inputs,
-    validate_option_type,
-    validate_steps
-)
 import numpy as np
+
+from utils import validate_model_inputs, validate_option_type, validate_steps
+
 
 def binomial_tree(
         S: float,

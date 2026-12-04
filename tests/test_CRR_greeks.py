@@ -3,17 +3,16 @@ import numpy as np
 from binomial_tree import (
     crr_delta,
     crr_gamma,
-    crr_vega,
     crr_rho,
     crr_theta,
+    crr_vega,
 )
-
 from greeks import (
     black_scholes_delta,
     black_scholes_gamma,
-    black_scholes_vega,
     black_scholes_rho,
     black_scholes_theta,
+    black_scholes_vega,
 )
 
 

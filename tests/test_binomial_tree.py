@@ -1,5 +1,7 @@
 import numpy as np
+
 from binomial_tree import binomial_tree
+
 
 def test_known_value():
 

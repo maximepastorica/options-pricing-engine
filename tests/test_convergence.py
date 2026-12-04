@@ -1,6 +1,8 @@
-from black_scholes import black_scholes
-from binomial_tree import binomial_tree
 import numpy as np
+
+from binomial_tree import binomial_tree
+from black_scholes import black_scholes
+
 
 def test_crr_convergence() -> None:
 

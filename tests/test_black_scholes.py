@@ -1,6 +1,8 @@
 import numpy as np
 import pytest
+
 from black_scholes import black_scholes
+
 
 # Check whether the put-call parity C - P = S - K*exp(-r*T) is satisfied.
 def test_put_call_parity():

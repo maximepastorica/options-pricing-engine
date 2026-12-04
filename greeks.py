@@ -1,7 +1,10 @@
-from utils import compute_d1_d2, validate_model_inputs, validate_option_type
-from scipy.stats import norm
 from collections.abc import Callable
+
 import numpy as np
+from scipy.stats import norm
+
+from utils import compute_d1_d2, validate_model_inputs, validate_option_type
+
 
 def black_scholes_delta(
     S: float,

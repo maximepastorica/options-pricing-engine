@@ -1,20 +1,20 @@
 import numpy as np
+
 from black_scholes import black_scholes
 from greeks import (
     black_scholes_delta,
-    numerical_delta,
     black_scholes_gamma,
-    numerical_gamma,
-    black_scholes_vega,
-    numerical_vega,
     black_scholes_rho,
-    numerical_rho,
     black_scholes_theta,
-    numerical_theta
+    black_scholes_vega,
+    numerical_delta,
+    numerical_gamma,
+    numerical_rho,
+    numerical_theta,
+    numerical_vega,
 )
 
 
-        
 def test_analytical_vs_numerical_delta():
 
     rng = np.random.default_rng(42)
